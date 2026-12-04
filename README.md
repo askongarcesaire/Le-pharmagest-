@@ -8,10 +8,16 @@ Node.js · Express · PostgreSQL · JWT
 
 ## Installation
 
-1. Créez la base de données : `createdb pharmagest`
-2. Importez le schéma : `psql -d pharmagest -f schema.sql`
-3. Installez les dépendances : `npm install`
-4. Lancez le serveur : `npm run dev`
+### 1. Base de données
+
+createdb pharmagest
+psql -d pharmagest -f backend/database/schema.sql
+
+### 2. Backend
+
+cd backend
+cp .env.example .env
+npm install
+npm run dev
 
 L'API démarre sur http://localhost:4000.
-
